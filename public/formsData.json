@@ -1,0 +1,110 @@
+[
+  {
+    "id": 10001,
+    "firstname": "Mala",
+    "lastname": "S",
+    "email": "malaselvaraj307@gmail.com",
+    "password": "789024",
+    "phone": "09751261797",
+    "address": "8/309, south street\nPullukkattu valasai"
+  },
+  {
+    "id": 10003,
+    "firstname": "kumar",
+    "lastname": "K",
+    "email": "kumar@gmail.com",
+    "password": "89456",
+    "phone": "6789009098",
+    "address": "chennai"
+  },
+  {
+    "id": 10004,
+    "firstname": "sasi",
+    "lastname": "J",
+    "email": "sasi@gmai.com",
+    "password": "096790",
+    "phone": "8977093408",
+    "address": "tenkasi"
+  },
+  {
+    "id": 10005,
+    "firstname": "vijayalakshmi",
+    "lastname": "shenbagaraj",
+    "email": "viji@gmail.com",
+    "password": "viji@123",
+    "phone": "9025021974",
+    "address": "chennai"
+  },
+  {
+    "id": 10006,
+    "firstname": "user",
+    "lastname": "1",
+    "email": "user1@gmail.com",
+    "password": "4576",
+    "phone": "678934350",
+    "address": "mumbai"
+  },
+  {
+    "id": 10007,
+    "firstname": "user ",
+    "lastname": "2",
+    "email": "user2@gmail.com",
+    "password": "89034",
+    "phone": "987563450",
+    "address": "8/309, south street\nPullukkattu valasai"
+  },
+  {
+    "id": 10008,
+    "firstname": "user",
+    "lastname": "3",
+    "email": "user3@gmail.com",
+    "password": "4536",
+    "phone": "985674229",
+    "address": "tenkasi"
+  },
+  {
+    "id": 10009,
+    "firstname": "user ",
+    "lastname": "5",
+    "email": "user5@gmail.com",
+    "password": "7859",
+    "phone": "9056217845",
+    "address": "kerala"
+  },
+  {
+    "id": 10010,
+    "firstname": "user ",
+    "lastname": "6",
+    "email": "user6@gmail.com",
+    "password": "453609",
+    "phone": "9057862308",
+    "address": "madurai"
+  },
+  {
+    "id": 10011,
+    "firstname": "user 6",
+    "lastname": "",
+    "email": "user6@gmail.com",
+    "password": "56879",
+    "phone": "90234487590",
+    "address": ""
+  },
+  {
+    "id": 10012,
+    "firstname": "user",
+    "lastname": "7",
+    "email": "user7@gmail.com",
+    "password": "pwd@123",
+    "phone": "09751261797",
+    "address": "8/309, south street\nPullukkattu valasai"
+  },
+  {
+    "id": 10013,
+    "firstname": "user ",
+    "lastname": "8",
+    "email": "user8@gmail.com",
+    "password": "pwd@123",
+    "phone": "89704623",
+    "address": "8/309, south street\nPullukkattu valasai"
+  }
+]
